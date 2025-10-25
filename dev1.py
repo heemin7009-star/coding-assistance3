@@ -1,5 +1,8 @@
-def dev():
+def dev1():
     print('dev1')
 
-def dev():
+def dev2():
     print('dev2')
+
+def dev3():
+    print('dev3')
